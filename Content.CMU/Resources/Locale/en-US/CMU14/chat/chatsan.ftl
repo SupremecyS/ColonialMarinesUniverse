@@ -189,12 +189,6 @@ cm-chatsan-replacement-orbital-bomb = skyfire
 cm-chatsan-word-orbital-bombardment = orbital bombardment
 cm-chatsan-replacement-orbital-bombardment = skyfire
 
-cm-chatsan-word-engie = engie
-cm-chatsan-replacement-engie = tall builder
-
-cm-chatsan-word-engineer = engineer
-cm-chatsan-replacement-engineer = tall builder
-
 cm-chatsan-word-comtech = comtech
 cm-chatsan-replacement-comtech = tall builder
 
@@ -522,9 +516,6 @@ cm-chatsan-replacement-nades = boomsticks
 cm-chatsan-word-nuke = nuke
 cm-chatsan-replacement-nuke = hive killer
 
-cm-chatsan-word-intel = intel
-cm-chatsan-replacement-intel = scavenger hosts
-
 cm-chatsan-word-survivor = survivor
 cm-chatsan-replacement-survivor = planet tall
 
@@ -557,9 +548,6 @@ cm-chatsan-replacement-bald = crestless
 
 cm-chatsan-word-woyer = woyer
 cm-chatsan-replacement-woyer = warrior
-
-cm-chatsan-word-sigma = sigma
-cm-chatsan-replacement-sigma = prime
 
 cm-chatsan-word-xigma = xigma
 cm-chatsan-replacement-xigma = prime
