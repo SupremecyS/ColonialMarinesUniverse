@@ -36,7 +36,7 @@ cm-chatsan-word-omg = omg
 cm-chatsan-replacement-omg = oh my God
 
 cm-chatsan-word-omfg = omfg
-cm-chatsan-replacement-omfg = oh my God
+cm-chatsan-replacement-omfg = oh my fucking God
 
 cm-chatsan-word-stfu = stfu
 cm-chatsan-replacement-stfu = shut up
@@ -83,8 +83,6 @@ cm-chatsan-replacement-sw = south-west
 
 
 # Xeno
-cm-chatsan-word-eorg-xeno = eorg
-cm-chatsan-replacement-eorg-xeno = sister harm
 
 cm-chatsan-word-sniper = sniper
 cm-chatsan-replacement-sniper = long spitter
@@ -286,9 +284,6 @@ rmc-chatsan-replacement-commandant = tall queen mother
 
 rmc-chatsan-word-high-command = high command
 rmc-chatsan-replacement-high-command = tall queen mother
-
-cm-chatsan-word-lz = lz
-cm-chatsan-replacement-lz = metal bird perch
 
 cm-chatsan-word-shoot = shoot
 cm-chatsan-replacement-shoot = spit
@@ -542,39 +537,6 @@ cm-chatsan-replacement-surv = planet tall
 cm-chatsan-word-survs = survs
 cm-chatsan-replacement-survs = planet talls
 
-cm-chatsan-word-bro = bro
-cm-chatsan-replacement-bro = sister
-
-cm-chatsan-word-bruh = bruh
-cm-chatsan-replacement-bruh = sister
-
-cm-chatsan-word-bvro = bvro
-cm-chatsan-replacement-bvro = sister
-
-cm-chatsan-word-xro = xro
-cm-chatsan-replacement-xro = sister
-
-cm-chatsan-word-naur = naur
-cm-chatsan-replacement-naur = no
-
-cm-chatsan-word-dancer = d*ncer
-cm-chatsan-replacement-dancer = dancer
-
-cm-chatsan-word-larba = larba
-cm-chatsan-replacement-larba = larva
-
-cm-chatsan-word-toob = toob
-cm-chatsan-replacement-toob = tube
-
-cm-chatsan-word-toober = toober
-cm-chatsan-replacement-toober = tuber
-
-cm-chatsan-word-cooked = cooked
-cm-chatsan-replacement-cooked = doomed
-
-cm-chatsan-word-xooked = xooked
-cm-chatsan-replacement-xooked = doomed
-
 cm-chatsan-word-xibidi = xibidi
 cm-chatsan-replacement-xibidi = tall seat
 
@@ -583,27 +545,6 @@ cm-chatsan-replacement-mcxonald = tall garden
 
 cm-chatsan-word-mcxonalds = mcxonalds
 cm-chatsan-replacement-mcxonalds = tall garden
-
-cm-chatsan-word-slop = slop
-cm-chatsan-replacement-slop = hell
-
-cm-chatsan-word-god = god
-cm-chatsan-replacement-god = queen mother
-
-cm-chatsan-word-xod = xod
-cm-chatsan-replacement-xod = queen mother
-
-cm-chatsan-word-jesus = jesus
-cm-chatsan-replacement-jesus = queen mother
-
-cm-chatsan-word-xesus = xesus
-cm-chatsan-replacement-xesus = queen mother
-
-cm-chatsan-word-jesus-christ = jesus christ
-cm-chatsan-replacement-jesus-christ = queen mother
-
-cm-chatsan-word-yung = yung
-cm-chatsan-replacement-yung = young
 
 cm-chatsan-word-croosh = croosh
 cm-chatsan-replacement-croosh = crush
@@ -628,9 +569,6 @@ cm-chatsan-word-cade = cade
 cm-chatsan-word-barricades = barricades
 cm-chatsan-word-cades = cades
 cm-chatsan-replacement-barricades = metal resin
-
-cm-chatsan-word-barbed = barbed
-cm-chatsan-replacement-barbed = spiked
 
 cm-chatsan-word-barbs = barbs
 cm-chatsan-word-barbed-wire = barbed wire
@@ -701,9 +639,6 @@ cm-chatsan-replacement-baton = shock stick
 cm-chatsan-word-batons = batons
 cm-chatsan-replacement-batons = shock sticks
 
-cm-chatsan-word-prisoner = prisoner
-cm-chatsan-replacement-prisoner = caged one
-
 cm-chatsan-word-battery = battery
 cm-chatsan-replacement-battery = light core
 
@@ -733,9 +668,6 @@ cm-chatsan-replacement-gunshot = spit burst
 cm-chatsan-word-gunshots = gunshots
 cm-chatsan-replacement-gunshots = spit bursts
 
-cm-chatsan-word-paper = paper
-cm-chatsan-replacement-paper = message sheet
-
 cm-chatsan-word-folder = folder
 cm-chatsan-replacement-folder = sheet holder
 
@@ -760,9 +692,6 @@ cm-chatsan-word-replacement-cap = capture
 cm-chatsan-word-caps = caps
 cm-chatsan-word-replacement-caps = captures
 
-cm-chatsan-word-capped = capped
-cm-chatsan-word-replacement-capped = captured
-
 cm-chatsan-word-phero = phero
 cm-chatsan-word-replacement-phero = pheromone
 
@@ -777,10 +706,6 @@ cm-chatsan-word-replacement-batoned = daze spitted
 
 cm-chatsan-word-batonged = batonged
 cm-chatsan-word-replacement-batonged = daze spitted
-
-cm-chatsan-word-xover = xover
-cm-chatsan-word-xenover = xenover
-cm-chatsan-word-replacement-xover = over
 
 cm-chatsan-word-m2c = m2c
 cm-chatsan-word-replacement-m2c = heavy mounted spitter
@@ -878,14 +803,8 @@ cm-chatsan-word-replacement-valk = valkyrie
 cm-chatsan-word-valks = valks
 cm-chatsan-word-replacement-valks = valkyries
 
-cm-chatsan-word-lessy = lessy
-cm-chatsan-word-replacement-lessy = lesser
-
 cm-chatsan-word-gamba = gamba
 cm-chatsan-word-replacement-gamba = gamble
 
 cm-chatsan-word-pheros = pheros
 cm-chatsan-word-replacement-pheros = pheromones
-
-cm-chatsan-word-gens = gens
-cm-chatsan-word-replacement-gens = light cores
