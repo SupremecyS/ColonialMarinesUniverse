@@ -796,3 +796,6 @@ cm-chatsan-word-replacement-gamba = gamble
 
 cm-chatsan-word-pheros = pheros
 cm-chatsan-word-replacement-pheros = pheromones
+
+cm-chatsan-word-god = god
+cm-chatsan-word-replacement-god = queen mother
